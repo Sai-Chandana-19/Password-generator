@@ -1,0 +1,43 @@
+========================================
+      PASSWORD GENERATOR
+========================================
+
+Example 1
+
+Enter password length: 8
+
+Generated Password:
+A@9m#P2!
+
+----------------------------------------
+
+Example 2
+
+Enter password length: 12
+
+Generated Password:
+kL9@qW#8m!X2
+
+----------------------------------------
+
+Example 3
+
+Enter password length: 0
+
+Password length must be greater than zero.
+
+----------------------------------------
+
+Example 4
+
+Enter password length: -5
+
+Password length must be greater than zero.
+
+----------------------------------------
+
+Example 5
+
+Enter password length: abc
+
+Please enter a valid number.

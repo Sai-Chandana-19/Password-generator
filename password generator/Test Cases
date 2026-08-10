@@ -1,0 +1,47 @@
+Test Case 1
+
+Input:
+Password Length = 8
+
+Expected Output:
+Generates a random password of 8 characters.
+
+-------------------------------------
+
+Test Case 2
+
+Input:
+Password Length = 12
+
+Expected Output:
+Generates a random password of 12 characters.
+
+-------------------------------------
+
+Test Case 3
+
+Input:
+Password Length = 0
+
+Expected Output:
+Password length must be greater than zero.
+
+-------------------------------------
+
+Test Case 4
+
+Input:
+Password Length = -5
+
+Expected Output:
+Password length must be greater than zero.
+
+-------------------------------------
+
+Test Case 5
+
+Input:
+Password Length = abc
+
+Expected Output:
+Please enter a valid number.
